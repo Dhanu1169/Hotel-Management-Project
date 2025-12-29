@@ -1,0 +1,178 @@
+/* ================= FOOTER BASE ================= */
+.footer {
+  position: relative;
+  margin-top: 100px;
+  color: #e5e7eb;
+  font-size: 14px;
+  overflow: hidden;
+
+  /* 🔥 Animated gradient background */
+  background: linear-gradient(
+    270deg,
+    #020617,
+    #0f172a,
+    #1e3a8a,
+    #020617,
+    #312e81
+  );
+  background-size: 600% 600%;
+  animation: footerGradient 15s ease infinite;
+}
+
+/* 🌈 Gradient animation */
+@keyframes footerGradient {
+  0%   { background-position: 0% 50%; }
+  25%  { background-position: 50% 50%; }
+  50%  { background-position: 100% 50%; }
+  75%  { background-position: 50% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ================= GLOW OVERLAY ================= */
+.footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at top,
+    rgba(250, 204, 21, 0.15),
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+/* ================= CONTAINER ================= */
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 45px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ================= SECTIONS ================= */
+.footer-section {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(8px);
+  border-radius: 14px;
+  padding: 20px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.footer-section:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* ================= LOGO ================= */
+.footer-logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #facc15;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+  transition: all 0.4s ease;
+}
+
+.footer-logo:hover {
+  text-shadow:
+    0 0 10px rgba(250,204,21,0.7),
+    0 0 25px rgba(250,204,21,0.5);
+  transform: scale(1.05);
+}
+
+/* ================= HEADINGS ================= */
+.footer-section h3 {
+  font-size: 16px;
+  color: #ffffff;
+  margin-bottom: 18px;
+  position: relative;
+}
+
+/* Neon underline */
+.footer-section h3::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #facc15, #fde047);
+  box-shadow: 0 0 10px rgba(250,204,21,0.8);
+  transition: width 0.4s ease;
+}
+
+.footer-section:hover h3::after {
+  width: 45px;
+}
+
+/* ================= TEXT ================= */
+.footer-section p {
+  line-height: 1.8;
+  color: #cbd5f5;
+}
+
+/* ================= LINKS ================= */
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 14px;
+}
+
+.footer-section ul li a {
+  color: #cbd5f5;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Hover animation */
+.footer-section ul li a:hover {
+  color: #facc15;
+  padding-left: 12px;
+  text-shadow: 0 0 10px rgba(250,204,21,0.6);
+}
+
+/* Underline animation */
+.footer-section ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 1px;
+  background: #facc15;
+  box-shadow: 0 0 6px rgba(250,204,21,0.8);
+  transition: width 0.35s ease;
+}
+
+.footer-section ul li a:hover::after {
+  width: 100%;
+}
+
+/* Click feedback */
+.footer-section ul li a:active {
+  transform: scale(0.92);
+  color: #fde047;
+}
+
+/* ================= BOTTOM BAR ================= */
+.footer-bottom {
+  text-align: center;
+  padding: 18px;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  background: rgba(0,0,0,0.3);
+  color: #e5e7eb;
+  transition: color 0.4s ease;
+}
+
+.footer-bottom:hover {
+  color: #facc15;
+}

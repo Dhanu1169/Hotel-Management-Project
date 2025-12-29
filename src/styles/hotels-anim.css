@@ -1,0 +1,73 @@
+/* ================= MASCOT SCREEN ================= */
+.mascot-screen {
+  height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(
+    270deg,
+    #ff0080,
+    #ff8c00,
+    #faff00,
+    #00ffcc,
+    #0066ff,
+    #8a2be2
+  );
+  background-size: 600% 600%;
+  animation: rainbowBG 8s ease infinite;
+
+  color: white;
+  text-align: center;
+}
+
+/* 🌈 BACKGROUND */
+@keyframes rainbowBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ================= MASCOT ================= */
+.mascot {
+  font-size: 90px;
+  margin-bottom: 20px;
+
+  animation: welcome 1.5s ease-in-out infinite;
+}
+
+/* 🧍‍♂️ OPEN HANDS / WELCOME FEEL */
+@keyframes welcome {
+  0% {
+    transform: scale(0.8) rotate(-5deg);
+  }
+  50% {
+    transform: scale(1.1) rotate(5deg);
+  }
+  100% {
+    transform: scale(0.8) rotate(-5deg);
+  }
+}
+
+.mascot-screen h2 {
+  font-size: 24px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 15px rgba(255,255,255,0.8);
+}
+
+/* ================= HOTELS ENTER ANIMATION ================= */
+.hotel-enter {
+  animation: hotelsIn 1.2s ease forwards;
+}
+
+@keyframes hotelsIn {
+  from {
+    opacity: 0;
+    transform: scale(0.85) translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
